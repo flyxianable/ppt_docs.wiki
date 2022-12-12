@@ -30,5 +30,9 @@ moov可以比如成是整个视频的目录，想要播放视频的话，必须�
 
 3、HLS格式
 
+https://zhuanlan.zhihu.com/p/162947124
 
+![image](https://user-images.githubusercontent.com/2321886/207005846-c710a080-0d03-4d76-b5e2-0173b1f1bb06.png)
+
+客户端播放HLS视频流的逻辑其实非常简单，HLS中的index文件就是m3u8的文件，先下载一级Index file，它里面记录了二级索引文件（Alternate-A、Alternate-B、Alternate-C）的地址，然后客户端再去下载二级索引文件，二级索引文件中又记录了TS文件的下载地址，这样客户端就可以按顺序下载TS视频文件并连续播放。
 
